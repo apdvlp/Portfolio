@@ -9,8 +9,46 @@ export default function ResumeModal({ isOpen, onClose }) {
       if (e.key === 'Escape') onClose();
     };
     if (isOpen) window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    const handleDownloadPdf = async () => {
+    const pdfUrl = '/Aman_Krishnachandra_Pal_Resume.pdf';
+    try {
+      const response = await fetch(pdfUrl);
+      if (!response.ok) throw new Error('PDF fetch failed');
+      const blob = await response.blob();
+      const blobUrl = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = blobUrl;
+      link.download = 'Aman_Krishnachandra_Pal_Resume.pdf';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      setTimeout(() => URL.revokeObjectURL(blobUrl), 1000);
+    } catch {
+      window.open(pdfUrl, '_blank', 'noopener,noreferrer');
+    }
+  };
+
+  return () => window.removeEventListener('keydown', onKeyDown);
   }, [isOpen, onClose]);
+
+  const handleDownloadPdf = async () => {
+    const pdfUrl = '/Aman_Krishnachandra_Pal_Resume.pdf';
+    try {
+      const response = await fetch(pdfUrl);
+      if (!response.ok) throw new Error('PDF fetch failed');
+      const blob = await response.blob();
+      const blobUrl = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = blobUrl;
+      link.download = 'Aman_Krishnachandra_Pal_Resume.pdf';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      setTimeout(() => URL.revokeObjectURL(blobUrl), 1000);
+    } catch {
+      window.open(pdfUrl, '_blank', 'noopener,noreferrer');
+    }
+  };
 
   return (
     <AnimatePresence>
@@ -49,14 +87,14 @@ export default function ResumeModal({ isOpen, onClose }) {
                   <Printer className="h-3.5 w-3.5" />
                   Print / Save PDF
                 </button>
-                <a
-                  href="/Aman_Krishnachandra_Pal_Resume.pdf"
-                  download="Aman_Krishnachandra_Pal_Resume.pdf"
+                <button
+                  type="button"
+                  onClick={handleDownloadPdf}
                   className="inline-flex items-center gap-1.5 rounded-lg bg-blue-600 px-3 py-1.5 text-xs font-semibold text-white hover:bg-blue-700"
                 >
                   <Download className="h-3.5 w-3.5" />
                   Download PDF
-                </a>
+                </button>
                 <button
                   type="button"
                   onClick={onClose}

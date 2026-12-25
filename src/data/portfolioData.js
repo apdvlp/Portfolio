@@ -14,9 +14,9 @@ export const PERSONAL_INFO = {
   githubUsername: 'apdvlp',
   availability: 'Open to Work · Full-Stack / Python / React Roles',
   about:
-    'Full Stack Python Developer with an 8-month intensive specialization from TryCatch Classes (Borivali), a Diploma in Information Technology from Government Polytechnic, Mumbai (May 2025), and currently pursuing a BCA (Distance Learning) at Thakur Shyamnarayan Engineering College. Experienced in deploying live production applications on GCP (Cloud Run, Cloud SQL) and AWS (EC2) using Docker, while leveraging AI-assisted workflows (Gemini, Claude, Antigravity) for rapid, high-quality product delivery.',
+    'Full Stack Python Developer with an 8-month intensive specialization from TryCatch Classes, a Diploma in Information Technology from Government Polytechnic, Mumbai (May 2025), and currently pursuing a BCA (Distance Learning). Proven experience building and deploying live production web applications on GCP (Cloud Run, Cloud SQL), AWS (EC2), and Vercel using Python, Django REST Framework, FastAPI, React, MySQL, and Docker, while leveraging AI-assisted workflows (Gemini, Claude, ChatGPT, Antigravity) for rapid product delivery.',
   highlights: [
-    { label: 'Cloud Deployments', value: 'GCP Cloud Run · AWS EC2' },
+    { label: 'Cloud & Hosting', value: 'GCP · AWS EC2 · Vercel' },
     { label: 'Primary Stack', value: 'Python · DRF · FastAPI · React' },
     { label: 'Training', value: '8-Month Intensive Specialization' },
   ],
@@ -86,18 +86,17 @@ export const PROJECTS = [
   {
     id: 'yogaconnect',
     title: 'YogaConnect – Yoga Studio Booking Platform',
-    tagline: 'Cloud-native studio & class booking platform on GCP',
+    tagline: 'Cloud-native studio & class booking platform on Vercel & Cloud SQL',
     liveUrl: 'https://yoga-connect-ochre.vercel.app/',
     category: 'Vercel & Cloud SQL · Production',
     filterTags: ['React', 'Django / DRF', 'Cloud (GCP / AWS)', 'Razorpay'],
     tech: ['React', 'Django REST Framework', 'MySQL', 'Razorpay', 'Docker', 'Vercel'],
     summary:
-      'End-to-end yoga studio booking platform enabling students to discover sessions, book seats in real time, pay via Razorpay, and receive automated refunds, paired with a dedicated React Admin Dashboard.',
+      'Cloud-native yoga booking platform deployed on Vercel and Cloud SQL (MySQL) using Docker, featuring JWT RBAC (Student/Admin), real-time seat tracking, Razorpay payments & refunds, and a dedicated React Admin Dashboard.',
     highlights: [
-      'Cloud-native booking platform deployed on Google Cloud Run & Cloud SQL',
-      'JWT authentication with Student/Admin Role-Based Access Control (RBAC)',
-      'Razorpay payments & automated refund handling',
-      'Real-time seat tracking & dedicated React Admin Dashboard',
+      'Built and deployed a cloud-native yoga booking platform on Vercel and Cloud SQL (MySQL) using Docker',
+      'Implemented JWT authentication with role-based access control (Student/Admin) and real-time seat tracking',
+      'Integrated Razorpay payment & refund workflows, a dedicated React Admin Dashboard, and a mobile-first UI',
     ],
   },
   {
@@ -111,10 +110,9 @@ export const PROJECTS = [
     summary:
       'Multi-vendor gaming cafe booking platform deployed on AWS EC2 supporting live PC/PS5 slot reservations, per-venue Razorpay payment routing, Google OAuth sign-in, and separate Owner & Admin portals.',
     highlights: [
-      'Multi-vendor gaming cafe booking platform deployed on AWS EC2',
-      'Live PC/PS5 slot booking with real-time station availability',
-      'Per-venue Razorpay payment routing & Google OAuth',
-      'Role-based Owner & Admin portals for multi-venue management',
+      'Built and deployed a full-stack multi-vendor gaming cafe booking platform on AWS EC2 with MySQL and DRF',
+      'Engineered live PC/PS5 slot booking and per-venue Razorpay payment routing for multi-vendor transactions',
+      'Integrated Google OAuth authentication alongside role-based Owner & Admin portals for venue management',
     ],
   },
   {
@@ -128,10 +126,9 @@ export const PROJECTS = [
     summary:
       'Tournament management and booking platform built with Django Class-Based Views (CBV), DRF Serializers, session/cookie Django authentication, and a responsive Material UI frontend.',
     highlights: [
-      'Tournament management system with RBAC admin dashboard',
-      'Class-Based Views (CBV) and DRF Serializers architecture',
-      'Session/cookie-based Django authentication',
-      'Responsive Material UI (MUI) interface',
+      'Developed a tournament management system featuring an admin dashboard with role-based access control and CBV architecture',
+      'Designed secure RESTful APIs using DRF Serializers and implemented session/cookie-based Django Auth',
+      'Built a responsive, interactive UI using React and Material UI to optimize the tournament booking lifecycle',
     ],
   },
   {
@@ -156,10 +153,9 @@ export const PROJECTS = [
     summary:
       'Full-stack personal finance and analytics application (accelerated via Antigravity) featuring bcrypt JWT auth with rate limiting, DECIMAL precision accounting, optimized SQL queries, and automated CI/CD.',
     highlights: [
-      'JWT auth with bcrypt hashing & rate limiting',
-      'DECIMAL precision with composite-index & GROUP BY query optimization',
-      'Interactive Recharts analytics dashboard',
-      'Automated Pytest suite & GitHub Actions CI/CD pipeline',
+      'Built a full-stack personal finance app (accelerated via Antigravity) with JWT auth (bcrypt, rate limiting), per-user isolation, and DECIMAL precision',
+      'Optimized reporting queries using composite indexes and GROUP BY aggregations with interactive Recharts analytics',
+      'Implemented automated Pytest API test suites, containerized with Docker Compose, and automated via GitHub Actions',
     ],
   },
 ];
@@ -171,13 +167,14 @@ export const TIMELINE = {
       organization: 'Bellaluna Gaming Studio Pvt. Ltd., Mumbai',
       period: 'Feb 2025 – Jul 2025',
       description:
-        'UI/UX strategies, gameplay mechanics (Godot, Unity, Unreal), external API integration, and cross-platform builds.',
+        'Developed UI/UX strategies, assisted with gameplay mechanics (Godot, Unity, Unreal), integrated external APIs, and packaged cross-platform builds.',
     },
     {
       title: 'Industry Project Contributor',
       organization: 'DevionX Technologies',
       period: 'Nov 2024',
-      description: 'Academic industry project "The Samay Panchang".',
+      description:
+        'Completed the academic industry project "The Samay Panchang" under industry expert mentorship.',
     },
   ],
   education: [
