@@ -48,6 +48,7 @@ export const TECH_STACK = [
       'HTML5',
       'CSS3',
       'Recharts',
+      'UI/UX Strategies',
     ],
   },
   {
@@ -58,6 +59,7 @@ export const TECH_STACK = [
       'SQLite',
       'Google Cloud Platform (Cloud Run, Cloud SQL)',
       'AWS EC2',
+      'Vercel',
       'Docker',
       'Docker Compose',
       'GitHub Actions CI',
@@ -67,14 +69,13 @@ export const TECH_STACK = [
     category: 'Auth, Testing & AI Tools',
     iconKey: 'shield',
     items: [
-      'JWT',
-      'Google OAuth',
+      'JWT / OAuth / Session Auth',
       'RBAC',
       'Razorpay API',
       'Pytest',
       'Git',
       'GitHub',
-      'AI-Assisted Development (Gemini, Claude, Antigravity)',
+      'AI-Assisted Development (Gemini, Claude, ChatGPT, Antigravity)',
     ],
   },
 ];
@@ -86,10 +87,10 @@ export const PROJECTS = [
     id: 'yogaconnect',
     title: 'YogaConnect – Yoga Studio Booking Platform',
     tagline: 'Cloud-native studio & class booking platform on GCP',
-    liveUrl: 'https://yogaconnect-frontend-840510906140.asia-south1.run.app/',
-    category: 'GCP Cloud Run · Production',
+    liveUrl: 'https://yoga-connect-ochre.vercel.app/',
+    category: 'Vercel & Cloud SQL · Production',
     filterTags: ['React', 'Django / DRF', 'Cloud (GCP / AWS)', 'Razorpay'],
-    tech: ['React', 'Django REST Framework', 'MySQL', 'Razorpay', 'Docker', 'GCP'],
+    tech: ['React', 'Django REST Framework', 'MySQL', 'Razorpay', 'Docker', 'Vercel'],
     summary:
       'End-to-end yoga studio booking platform enabling students to discover sessions, book seats in real time, pay via Razorpay, and receive automated refunds, paired with a dedicated React Admin Dashboard.',
     highlights: [
